@@ -1,0 +1,1 @@
+*wiki is tentative, for source of truth see repository's `docs/` folder.*
